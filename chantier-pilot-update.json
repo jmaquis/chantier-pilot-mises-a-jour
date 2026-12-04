@@ -1,64 +1,64 @@
 {
-  "version": "1.1.0",
-  "filename": "Chantier-Pilot-Setup-1.1.0-x64.exe",
-  "size": 116977207,
-  "sha256": "d12f8f14ad3c8ce96048b0d7aaec2e1e87a514461e61c83c3149e817f25d13f5",
+  "version": "1.2.0",
+  "filename": "Chantier-Pilot-Setup-1.2.0-x64.exe",
+  "size": 116900588,
+  "sha256": "1c4222c702f630b26fb1b87a29685a55c31373cf5dbebf4ed088c41e65fc7713",
   "parts": [
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.001.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.001.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.002.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.002.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.003.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.003.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.004.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.004.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.005.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.005.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.006.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.006.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.007.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.007.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.008.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.008.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.009.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.009.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.010.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.010.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.011.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.011.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.012.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.012.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.013.part",
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.013.part",
       "size": 8388608
     },
     {
-      "url": "releases/v1.1.0/Chantier-Pilot-Setup-1.1.0-x64.exe.014.part",
-      "size": 7925303
+      "url": "releases/v1.2.0/Chantier-Pilot-Setup-1.2.0-x64.exe.014.part",
+      "size": 7848684
     }
   ]
 }
